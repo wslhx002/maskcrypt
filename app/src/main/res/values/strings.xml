@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MaskCrypt</string>
+    <string name="app_subtitle">文件加密 · 后缀伪装 · 可选密码</string>
+    <string name="how_it_works_title">使用方法</string>
+    <string name="how_it_works">1. 点击“加密文件”，从手机中选择任意文件\n2. 选择是否设置密码，再选择保存位置\n3. 解密时选择 .mcrypt 文件，应用会恢复原始文件名和内容</string>
+    <string name="encrypt_file">加密文件</string>
+    <string name="decrypt_file">解密文件</string>
+    <string name="ready">原文件会保留，不会自动删除</string>
+    <string name="security_note">无密码模式仅用于伪装，任何安装本应用的人都能还原。\n需要保密时，请启用密码并妥善保存；忘记密码将无法恢复。</string>
+</resources>

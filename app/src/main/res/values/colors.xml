@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#315EFB</color>
+    <color name="primary_dark">#2146C7</color>
+    <color name="background">#F6F7FB</color>
+    <color name="panel">#FFFFFF</color>
+    <color name="title">#172033</color>
+    <color name="secondary_text">#5E687B</color>
+    <color name="secondary_button">#E6EBFF</color>
+    <color name="success">#197044</color>
+    <color name="error">#B3261E</color>
+</resources>
